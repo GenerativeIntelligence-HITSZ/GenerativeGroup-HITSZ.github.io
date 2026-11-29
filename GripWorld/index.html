@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance. Method and all supplementary video cases.">
+  <meta name="theme-color" content="#ffffff">
+  <title>GRIPWorld | Interaction-Aware Robot World Modeling</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="catalog.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="paper-header">
+      <h1><span class="paper-name">GRIPWorld:</span> Interaction-Aware Robot World Modeling<br class="desktop-break"> with Single-Pass Geometric Guidance</h1>
+      <div class="authors"><span>Bin Han<sup>1</sup></span><span>Zhexin Zhang<sup>2</sup></span><span>Zhixin Wu<sup>1</sup></span><span>Yangyang Xu<sup>1,†</sup></span><span>Jun Yu<sup>1</sup></span></div>
+      <div class="affiliations"><span><sup>1</sup> Harbin Institute of Technology, Shenzhen</span><span><sup>2</sup> Hangzhou Dianzi University</span></div>
+      <p class="correspondence">† Corresponding author</p>
+      <nav class="paper-links" aria-label="Project navigation">
+        <a href="#method">Method</a>
+        <a href="#real">Video results</a>
+      </nav>
+    </header>
+
+    <section class="abstract-section" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>Action-conditioned world models offer a promising route to simulating robot interactions for policy evaluation and learning. However, RGB-centric prediction learns spatial structure implicitly, while explicit geometry generation introduces additional denoising, and scene-wide objectives do not explicitly prioritize manipulation-critical regions. To address these challenges, we propose <strong>GRIPWorld</strong>, an interaction-aware robot world model with single-pass geometric guidance. An action-conditioned depth-prediction branch learns future scene structure and provides intermediate features in a single forward pass per prediction window, guiding RGB denoising without sampling a complete future-depth sequence. Targeted interaction-region supervision further shapes these conditioning features to retain manipulation-relevant local information. Experiments demonstrate improved visual fidelity, spatial consistency, and local interaction quality in predicted robot videos. Real-world experiments further demonstrate the model’s utility for policy evaluation and policy improvement through synthetic data augmentation.</p>
+    </section>
+
+    <section class="method-section" id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Method</h2>
+      <figure>
+        <a class="method-zoom" href="assets/images/method-overview.webp" target="_blank" rel="noopener" aria-label="Enlarge GRIPWorld method overview"><img src="assets/images/method-overview.webp" width="2248" height="865" alt="GRIPWorld architecture, with a single-pass action-conditioned depth branch providing geometric guidance to RGB denoising, and training-time depth and interaction-region supervision."></a>
+        <figcaption>Overview of GRIPWorld. Click the figure to enlarge.</figcaption>
+      </figure>
+    </section>
+
+    <nav class="section-nav" aria-label="Supplementary video sections"><a href="#real">Real-world prediction</a><a href="#robotwin">RoboTwin comparison</a><a href="#ablation">Component ablations</a><a href="#diagnostics">Depth &amp; ROI</a></nav>
+
+    <section class="results-section" id="real" aria-labelledby="real-title">
+      <h2 id="real-title">Real-world Video Prediction</h2>
+      <p class="section-description">All five tasks are shown below. Head and wrist camera views play in sync across methods.</p>
+      <div id="real-gallery"></div>
+    </section>
+
+    <section class="results-section" id="robotwin" aria-labelledby="robotwin-title">
+      <h2 id="robotwin-title">RoboTwin 2.0 Comparisons</h2>
+      <p class="section-description">Compare reference and predicted observations across three manipulation tasks.</p>
+      <div id="robotwin-gallery"></div>
+    </section>
+
+    <section class="results-section" id="ablation" aria-labelledby="ablation-title">
+      <h2 id="ablation-title">Component Ablations</h2>
+      <p class="section-description">Inspect RGB-only prediction, geometric guidance, and depth and interaction-region supervision.</p>
+      <div id="ablation-gallery"></div>
+    </section>
+
+    <section class="results-section" id="diagnostics" aria-labelledby="diagnostics-title">
+      <h2 id="diagnostics-title">Depth and Interaction-Region Diagnostics</h2>
+      <p class="section-description">Reference and predicted RGB, inverse depth, and interaction regions across all five real-world tasks.</p>
+      <div id="diagnostics-gallery"></div>
+    </section>
+    <noscript><p>Enable JavaScript for the synchronized players. All original MP4 files are included in the real_robot, robotwin_comparison, robotwin_ablation, and video_diagnostics folders.</p></noscript>
+    <footer><p>GRIPWorld · Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance</p></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,872 @@
+{
+  "schema": "tracedit_final_presentation_v1",
+  "sections": [
+    {
+      "section": "Teaser",
+      "groups": [
+        {
+          "group_id": "c9a4e38dbe4d956a",
+          "sample": "Sample 01",
+          "clips": [
+            {
+              "clip_id": "1605d47f1dbda94e7104",
+              "method": "Source"
+            },
+            {
+              "clip_id": "20053cf2cfaf85fc6560",
+              "method": "Target"
+            },
+            {
+              "clip_id": "3581ff8de63fa42e30e0",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "3e32382604cf8db56afe",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "abe5bc2396943d671231",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "c3c9db171525cda5bf3e",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "884b26c010009978540c",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "5905f1e5205fc35a6f5a",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "cca4887520cbbe2b4e6a",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "b84a03bd9ca113c6",
+          "sample": "Sample 02",
+          "clips": [
+            {
+              "clip_id": "25c3fc00711fa477e516",
+              "method": "Source"
+            },
+            {
+              "clip_id": "e39d728bd3f0e58bb590",
+              "method": "Target"
+            },
+            {
+              "clip_id": "0bc30d7a0b89a3a6ab8a",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "c51bcf6eaff51c5c9d67",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "43392f19eb37f164535f",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "4ec38e1ae49dbd3f2afb",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "678b54b58e05b0c1feb8",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "468f055e1d55e76d7774",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "71b0912024b888845d8e",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "ab66b54e530d532a",
+          "sample": "Sample 03",
+          "clips": [
+            {
+              "clip_id": "ed4c6af6b943ac83c652",
+              "method": "Source"
+            },
+            {
+              "clip_id": "b3ab4886f248f9fcc237",
+              "method": "Target"
+            },
+            {
+              "clip_id": "7ade4a610da4f75a8367",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "8ed2095e0c11c6d838c0",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "64255da6e4e8e9840349",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "7d0d83b1f6745e48a89b",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "03472f8fe285db0e40b4",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "9eee9d7bcaa3ccfa2f7b",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "e9437c92a14c3bcfa6e5",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "59d43880754d951e",
+          "sample": "Sample 04",
+          "clips": [
+            {
+              "clip_id": "8f3ce4b454c505adb3dc",
+              "method": "Source"
+            },
+            {
+              "clip_id": "1614bb4f3d11bc378dfa",
+              "method": "Target"
+            },
+            {
+              "clip_id": "191f4181af0090afab3a",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "974f487ed226a912532b",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "08592e83c1bb94df5200",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "81da4cac4b81705accd2",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "2a8dde52d0bf0a854d49",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "958376f0f70d8b1dbbf5",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "b66719a588f4a7a8cf86",
+              "method": "Wan-Move"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Baseline Comparisons",
+      "groups": [
+        {
+          "group_id": "51085a19ade5a235",
+          "sample": "Sample 05",
+          "clips": [
+            {
+              "clip_id": "cb829bd0688a2a10256c",
+              "method": "Source"
+            },
+            {
+              "clip_id": "123c7286ad19ccdbd026",
+              "method": "Target"
+            },
+            {
+              "clip_id": "162580f7733bfac06c2c",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "c42b99d096bcd14e1c83",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "ff4d124bd7dc1905c932",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "cd25a5631fcfdaea0dd0",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "5e08f4d3e16f78a923ae",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "90fe9271b04b8beeaa87",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "43321c70644b83e506ce",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "ebf28e77549f6cd7",
+          "sample": "Sample 06",
+          "clips": [
+            {
+              "clip_id": "b66c64c9fae3d81450aa",
+              "method": "Source"
+            },
+            {
+              "clip_id": "1c4c58620293a48b1a10",
+              "method": "Target"
+            },
+            {
+              "clip_id": "30c405c59cedf0f03fa9",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "fdb91fb551149c76a1da",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "34bcfe312ce350927704",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "c196115c9b3e70958a43",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "99fbe6b2949f79640361",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "612c8aec84e7b6d88aca",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "171a57cc428a4a4e9669",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "1c9b156fdef62241",
+          "sample": "Sample 07",
+          "clips": [
+            {
+              "clip_id": "7462f8f087b9fc1aa6a1",
+              "method": "Source"
+            },
+            {
+              "clip_id": "e2119c37825c581a0a4b",
+              "method": "Target"
+            },
+            {
+              "clip_id": "041170c50a34756f4be9",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "43a110b63750a2e96e95",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "4f676e4c17552cce45b6",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "1fc67246911e37e0dce5",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "aaa4558ed0e11c8d73d9",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "c90ccb383d22e5669022",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "902a05f6bb8c13184a76",
+              "method": "Wan-Move"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Channel Selection",
+      "groups": [
+        {
+          "group_id": "e6c0c340d887b407",
+          "sample": "Sample 03",
+          "clips": [
+            {
+              "clip_id": "12379f74b578b353d1ea",
+              "method": "(a) Source"
+            },
+            {
+              "clip_id": "ebdaf5458f29924d55f6",
+              "method": "(b) All-channel editing"
+            },
+            {
+              "clip_id": "6a57bdf65346e94fca8d",
+              "method": "(d) Selected-channel editing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Ablations",
+      "groups": [
+        {
+          "group_id": "49aae6ac6208a20d",
+          "sample": "Sample 08",
+          "clips": [
+            {
+              "clip_id": "2acebb74d43a40268a6d",
+              "method": "Source"
+            },
+            {
+              "clip_id": "7d6d594159d478f588f9",
+              "method": "CoTracker3"
+            },
+            {
+              "clip_id": "dfd48e0eb111ea2e5039",
+              "method": "TAPIR"
+            },
+            {
+              "clip_id": "54dc631faaf7efa37409",
+              "method": "All Channels"
+            },
+            {
+              "clip_id": "7a57e6ac83dd960fcbfe",
+              "method": "Random Channels"
+            },
+            {
+              "clip_id": "8ce60d0004281e2c8686",
+              "method": "w/o Low-Pass"
+            },
+            {
+              "clip_id": "b579481bade225ab82bc",
+              "method": "Ours"
+            }
+          ]
+        },
+        {
+          "group_id": "5fa74647c825c230",
+          "sample": "Sample 09",
+          "clips": [
+            {
+              "clip_id": "1b5accc785082c2438d5",
+              "method": "Source"
+            },
+            {
+              "clip_id": "1accc37dd9584f70aac5",
+              "method": "CoTracker3"
+            },
+            {
+              "clip_id": "d499fdd57f7580dd08ee",
+              "method": "TAPIR"
+            },
+            {
+              "clip_id": "eb09c23e757e347390cc",
+              "method": "All Channels"
+            },
+            {
+              "clip_id": "163702993825ff30d492",
+              "method": "Random Channels"
+            },
+            {
+              "clip_id": "3b643163d76b94662818",
+              "method": "w/o Low-Pass"
+            },
+            {
+              "clip_id": "479f97a331de648ab4e8",
+              "method": "Ours"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "section": "Other Samples",
+      "groups": [
+        {
+          "group_id": "d59c18728e0cc321",
+          "sample": "Sample 12 · Version 01",
+          "clips": [
+            {
+              "clip_id": "798beae7d0bcb429ed8f",
+              "method": "Source"
+            },
+            {
+              "clip_id": "a3e2a200bfbd48e612bf",
+              "method": "Target"
+            },
+            {
+              "clip_id": "550ce9f38ce17f78fb08",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "7d7f255ae786ffcd8c0d",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "21ebb0bdf2ec1c5f2240",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "7ca6961ba54790c1d670",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "1045ed23fc70ac6d19b6",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "f9fcce9914e07bff7faa",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "cf08dc6b564c1a9f114e",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "0c9e643ebfbe19e8",
+          "sample": "Sample 13",
+          "clips": [
+            {
+              "clip_id": "5e25b5fd0961e5469f0a",
+              "method": "Source"
+            },
+            {
+              "clip_id": "c9c2973551796cdc6753",
+              "method": "Target"
+            },
+            {
+              "clip_id": "281ddea561425b26401d",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "e8eb0f361ef6b8a4283f",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "a0d3dc3bef8d5ab47021",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "7e3183f874d9739d9b18",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "9b5f9f903d2665cc19d7",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "09c0d99cabdca71c851a",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "9381e99cbf43a011cd82",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "a07b91735d6bb4b8",
+          "sample": "Sample 14 · Version 01",
+          "clips": [
+            {
+              "clip_id": "79fb297718117c259810",
+              "method": "Source"
+            },
+            {
+              "clip_id": "7a4a0f85c5008ba14b29",
+              "method": "Target"
+            },
+            {
+              "clip_id": "fa41db53bd0c9a3a5c5d",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "893121fb2d021da6c46e",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "00eda00ab86a7c8111fd",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "b6aeba70ff5083f79b10",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "b715db862b19bc3433ea",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "86adf855fbbac7445c68",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "13823e43f2ccbad8a061",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "fed63682212e539e",
+          "sample": "Sample 15 · Version 01",
+          "clips": [
+            {
+              "clip_id": "b012a965ce762ede0f0e",
+              "method": "Source"
+            },
+            {
+              "clip_id": "9f65224f8c484377cda6",
+              "method": "Target"
+            },
+            {
+              "clip_id": "29f6ca8cf2757c9952f0",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "428dc293df632652e50e",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "2351eab40a498a0ca482",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "21ea85c742c2a2bf365e",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "1ce9f6faf35d65901cd8",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "6d312265e3592bfedb26",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "33f672cbc8b2c9354154",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "6e5791f15edd0925",
+          "sample": "Sample 17",
+          "clips": [
+            {
+              "clip_id": "3f7ee3402c2263dabd03",
+              "method": "Source"
+            },
+            {
+              "clip_id": "0b2569b50d3321bc6d4b",
+              "method": "Target"
+            },
+            {
+              "clip_id": "5f5065e9273c8daa09d1",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "43640695ef33f6b04639",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "d0a4eb2a0861a6805eb9",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "f6023f0c234ba632a8c6",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "c0bc3e971091c1ed9d81",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "3ed3268f53a2fdfdfedd",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "01e40095d5541fed425b",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "a37ff352877866a4",
+          "sample": "Sample 24 · Version 01",
+          "clips": [
+            {
+              "clip_id": "7b4a7ab7475a3d2fc05e",
+              "method": "Source"
+            },
+            {
+              "clip_id": "80f6121a63198c14a878",
+              "method": "Target"
+            },
+            {
+              "clip_id": "b76cc13aa69beabc4da4",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "6a7be0b26b7d6d3a0886",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "5341b67dac16993c2a13",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "5200d81dd350d6870c95",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "d22aa51e5f18deaf9ba6",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "0cea0e5e4682099f8009",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "76f03066ec8a405436e8",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "22a481d37ddb4313",
+          "sample": "Sample 25",
+          "clips": [
+            {
+              "clip_id": "a72a29976ea8f165ef69",
+              "method": "Source"
+            },
+            {
+              "clip_id": "a2e60988c42f98e1ea1e",
+              "method": "Target"
+            },
+            {
+              "clip_id": "2d2c0bf9be144664469c",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "0e9a68298c76d4863741",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "79d51ec4f31af13b0824",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "462b8415603d68673ce0",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "9317569c93b18dc7fdc3",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "b38ff26a0cbe3534330a",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "f9b88ba1d664c5472985",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "c6e71199b3f4b172",
+          "sample": "Sample 26",
+          "clips": [
+            {
+              "clip_id": "01e6e807caba938dcedc",
+              "method": "Source"
+            },
+            {
+              "clip_id": "820da569d8423cbabf3d",
+              "method": "Target"
+            },
+            {
+              "clip_id": "96a46f29853105f6e748",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "bf86a73b0db3bf19ddd3",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "f81165f1a9d297c03b6d",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "2c41104f8d739379eefd",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "e34a2119ecd339ce36fb",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "258b99189e974a92e8cf",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "1ccff024336c02fbeede",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "19d945a3745d89bb",
+          "sample": "Sample 34",
+          "clips": [
+            {
+              "clip_id": "3f619913c61428aeb4cc",
+              "method": "Source"
+            },
+            {
+              "clip_id": "221f1cbd1a42da66d909",
+              "method": "Target"
+            },
+            {
+              "clip_id": "3d956c17633b2ffc98b1",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "23045a7e95947b104418",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "f5bf2a18fc768d1ec7e5",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "49842ea0e64fc8be5bdc",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "7c777da27302973e39ab",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "20b46cfd895b2501d633",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "ac9aa8fb47e16fa186fb",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "f8308d06b7bc835c",
+          "sample": "Sample 38",
+          "clips": [
+            {
+              "clip_id": "1a0343a89ea6c4270cd0",
+              "method": "Source"
+            },
+            {
+              "clip_id": "cb87881bf48c59e2e2be",
+              "method": "Target"
+            },
+            {
+              "clip_id": "1e7cf6533ad0ac510e29",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "57a1260c1d5d41b63d35",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "d3384627d9e2dcede96d",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "343d4818d69a12241129",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "f2010fe839b03425a390",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "a970059933de20286097",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "3360ce770df8b5efba95",
+              "method": "Wan-Move"
+            }
+          ]
+        },
+        {
+          "group_id": "fe0c789599b2a3eb",
+          "sample": "Sample 37 · Version 02",
+          "clips": [
+            {
+              "clip_id": "4c221059d0e9cfab9151",
+              "method": "Source"
+            },
+            {
+              "clip_id": "3daa9c3cd61ee0e54110",
+              "method": "Target"
+            },
+            {
+              "clip_id": "2df4ebc4446267bbc6fd",
+              "method": "Ours"
+            },
+            {
+              "clip_id": "365debd8059d3da1560a",
+              "method": "ATI"
+            },
+            {
+              "clip_id": "e3617907b8f8dd357515",
+              "method": "SG-I2V"
+            },
+            {
+              "clip_id": "919227e3bd31c6f4ef52",
+              "method": "ReVideo"
+            },
+            {
+              "clip_id": "96e32fb5cac626734758",
+              "method": "MotionPro"
+            },
+            {
+              "clip_id": "f86fba7a130f5e55eeb8",
+              "method": "DragVideo"
+            },
+            {
+              "clip_id": "ad0fa25c0f2b7fa696c0",
+              "method": "Wan-Move"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

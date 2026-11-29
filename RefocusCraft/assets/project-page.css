@@ -265,3 +265,5 @@ select { min-height: 38px; }
   html { scroll-behavior: auto; }
   .paper-link { transition: none; }
 }
+
+.paper-header .correspondence { margin: 7px 0 0; color: var(--muted); font-size: .875rem; line-height: 1.6; }

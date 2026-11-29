@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="TraCEdit: Precise video motion editing via trajectory feedback and channel selection. Teaser video, method and all supplementary comparisons.">
+  <meta name="theme-color" content="#ffffff">
+  <title>TraCEdit | Precise Video Motion Editing</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/gallery-data.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="paper-header">
+      <h1><span class="paper-name">TraCEdit:</span> Precise Video Motion Editing<br>via Trajectory Feedback and Channel Selection</h1>
+      <div class="authors"><span>Zhiyuan Zhang<sup>1</sup></span><span>Bin Han<sup>1</sup></span><span>Cheng Xu<sup>2</sup></span><span>Yong Du<sup>3</sup></span><span>Yangyang Xu<sup>1,†</sup></span><span>Jun Yu<sup>1</sup></span></div>
+      <div class="affiliations"><span><sup>1</sup> Harbin Institute of Technology, Shenzhen</span><span><sup>2</sup> Singapore Management University</span><span><sup>3</sup> Ocean University of China</span></div>
+      <p class="correspondence">† Corresponding author</p>
+      <nav class="paper-links" aria-label="Project navigation"><a href="#project-video">Video</a><a href="#method">Method</a><a href="#results">Results</a></nav>
+    </header>
+
+    <section class="project-video-section" id="project-video" aria-label="TraCEdit teaser video">
+      <figure>
+        <video class="project-video" id="overview-video" src="assets/videos/teaser.mp4" poster="assets/images/teaser-poster.jpg" width="2432" height="1128" controls playsinline preload="none" aria-label="Original TraCEdit teaser video; columns show Source, SG-I2V, MotionPro, Wan-Move and TraCEdit">Your browser does not support embedded video. <a href="assets/videos/teaser.mp4">Download the teaser.</a></video>
+        <div class="teaser-methods" aria-label="Teaser columns"><span>Source</span><span>SG-I2V</span><span>MotionPro</span><span>Wan-Move</span><strong>TraCEdit</strong></div>
+        <figcaption>Precise motion editing while preserving the appearance and untargeted content of a source video.</figcaption>
+      </figure>
+    </section>
+
+    <section class="abstract-section" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>Trajectory-guided video motion editing aims to modify specified motions while preserving the appearance and untargeted content of a source video. Feature-similarity objectives do not directly measure trajectory-coordinate errors, while unrestricted latent optimization can introduce unintended changes to source content. We introduce <strong>TraCEdit</strong>, a video motion editing framework that combines explicit trajectory feedback with channel-selective latent updates. A differentiable observer estimates point trajectories from the generator’s current clean-latent prediction, providing coordinate-level feedback on deviations from the target motion. During denoising, these errors are backpropagated to refine the current noisy latent, forming a motion-correction loop while keeping the generation branch’s pretrained parameters frozen. To make corrective updates more targeted, we introduce response-based channel selection, which ranks latent channels by their estimated trajectory-loss reduction per unit latent displacement and restricts editing updates to a subset selected for each source video. Spatial low-pass filtering further suppresses high-frequency perturbations in the accumulated editing updates. Quantitative comparisons on 100 video editing tasks demonstrate that TraCEdit achieves higher trajectory accuracy and better preservation of subject appearance and background content than the evaluated baselines.</p>
+    </section>
+
+    <section class="method-section" id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Method</h2>
+      <figure>
+        <a class="method-zoom" href="assets/images/method-overview.webp" target="_blank" rel="noopener" aria-label="Enlarge the TraCEdit method figure"><img src="assets/images/method-overview.webp" width="1881" height="977" loading="lazy" alt="TraCEdit framework: start from a noisy source latent, use TrackNet trajectory feedback to correct motion, select latent channels, and apply spatial low-pass refinement before denoising continues."></a>
+        <figcaption>Overview of TraCEdit. Click the figure to enlarge.</figcaption>
+      </figure>
+      <p class="method-copy">TrackNet reads point trajectories from diffusion representations and provides differentiable feedback on target-coordinate errors. During denoising, TraCEdit uses this feedback to refine the noisy video latent. A response-based mask restricts updates to selected channels, and spatial low-pass filtering constrains the accumulated displacement. The generation branch’s pretrained parameters remain frozen during editing.</p>
+    </section>
+
+    <nav class="section-nav" aria-label="Supplementary video sections"><a href="#teaser-comparisons">Teaser comparisons</a><a href="#baselines">Baselines</a><a href="#channels">Channel selection</a><a href="#ablations">Ablations</a><a href="#other">Other samples</a></nav>
+
+    <div id="results">
+      <p class="gallery-summary">All 21 supplementary example groups are expanded below. Each group shares a synchronized timeline; all 179 original comparison clips are included.</p>
+      <section class="results-section" id="teaser-comparisons" aria-labelledby="teaser-title">
+        <h2 id="teaser-title">Teaser Comparisons</h2>
+        <p class="section-description">Four featured examples. Source, target motion, and TraCEdit are followed by the six comparison methods.</p>
+        <div id="gallery-teaser"></div>
+      </section>
+      <section class="results-section" id="baselines" aria-labelledby="baselines-title">
+        <h2 id="baselines-title">Baseline Comparisons</h2>
+        <p class="section-description">Three additional examples comparing ATI, SG-I2V, ReVideo, MotionPro, DragVideo, and Wan-Move.</p>
+        <div id="gallery-baselines"></div>
+      </section>
+      <section class="results-section" id="channels" aria-labelledby="channels-title">
+        <h2 id="channels-title">Channel Selection</h2>
+        <p class="section-description">Compare the source, all-channel editing, and selected-channel editing.</p>
+        <div id="gallery-channels"></div>
+      </section>
+      <section class="results-section" id="ablations" aria-labelledby="ablations-title">
+        <h2 id="ablations-title">Ablation Studies</h2>
+        <p class="section-description">Two examples examining trajectory observers, channel selection, and low-pass filtering.</p>
+        <div id="gallery-ablations"></div>
+      </section>
+      <section class="results-section" id="other" aria-labelledby="other-title">
+        <h2 id="other-title">Other Samples</h2>
+        <p class="section-description">Eleven curated examples from the finalized supplementary gallery, with the original sample and version labels.</p>
+        <div id="gallery-other"></div>
+      </section>
+      <p class="gallery-note">Comparison clips use the original five-second presentation timing. Original frames, method labels, sample groups, and version labels are preserved.</p>
+      <noscript><p>Enable JavaScript to use the synchronized comparisons. The original clips and posters are included in the assets folder.</p></noscript>
+    </div>
+
+    <footer><p>TraCEdit · Precise Video Motion Editing via Trajectory Feedback and Channel Selection</p></footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="MoReWAM: Motion-Guided Representations for World-Action Modeling. Method and all real-world, RoboCasa and LIBERO rollout videos.">
+  <meta name="theme-color" content="#ffffff">
+  <title>MoReWAM | Motion-Guided Representations for World-Action Modeling</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="catalog.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="paper-header">
+    <h1><span class="paper-name">MoReWAM:</span> Motion-Guided Representations<br class="desktop-break"> for World-Action Modeling</h1>
+    <div class="authors"><span>Zhexin Zhang<sup>1,2</sup></span><span>Bin Han<sup>2</sup></span><span>Yangyang Xu<sup>2,†</sup></span><span>Jun Yu<sup>2</sup></span></div>
+    <div class="affiliations"><span><sup>1</sup> Hangzhou Dianzi University</span><span><sup>2</sup> Harbin Institute of Technology, Shenzhen</span></div>
+    <p class="correspondence">† Corresponding author</p>
+    <nav class="paper-links" aria-label="Project navigation"><a href="#real">Video</a><a href="#method">Method</a><a href="#robocasa">Results</a></nav>
+  </header>
+  <section class="abstract-section" aria-labelledby="abstract-title">
+    <h2 id="abstract-title">Abstract</h2>
+    <p>World action models leverage pretrained video models to transfer knowledge of visual dynamics to robot control. However, representations optimized for video generation do not necessarily expose motion information in a form suitable for action prediction. We present <strong>MoReWAM</strong>, a framework that transforms a video world model’s internal motion knowledge into compact representations for robot control. From a single denoising pass through the frozen video backbone, we extract visual features and Attention Flow, a motion proxy that converts cross-frame attention correspondences into token-grid displacements without external flow estimators or motion annotations. We then introduce Motion-Guided Readout (MGR), a two-branch module that compresses visual transitions and displacement fields into complementary tokens. Both branches reconstruct the same Attention Flow through a shared decoder, guiding their representations to preserve motion-related information. These tokens complement dense visual context and proprioceptive state to condition action generation, while preserving the original video tokenizer and avoiding future RGB decoding. Experiments across simulation benchmarks and real-world bimanual manipulation tasks demonstrate the effectiveness of <strong>MoReWAM</strong>, highlighting the value of exposing and organizing a video model’s internal motion knowledge for robot control.</p>
+  </section>
+  <section class="method-section" id="method" aria-labelledby="method-title">
+    <h2 id="method-title">Method</h2>
+    <figure><a class="method-zoom" href="assets/images/method-overview.webp" target="_blank" rel="noopener" aria-label="Enlarge MoReWAM method overview"><img src="assets/images/method-overview.webp" width="2477" height="1194" loading="lazy" alt="MoReWAM extracts visual features and Attention Flow from a frozen video DiT in a single denoising step. Motion-Guided Readout compresses these into complementary representations, which condition action generation with visual context and robot state."></a><figcaption>Overview of MoReWAM. Click the figure to enlarge.</figcaption></figure>
+  </section>
+  <nav class="section-nav" aria-label="Rollout video sections"><a href="#real">Real-world ALOHA</a><a href="#robocasa">RoboCasa-GR1 Tabletop</a><a href="#libero">LIBERO</a></nav>
+  <section class="results-section" id="real" aria-labelledby="real-title">
+    <h2 id="real-title">Real-World ALOHA Experiments</h2>
+    <p class="section-description">Six real-world tasks, with three recorded trials for each task.</p>
+    <div id="real-gallery"></div>
+    <p class="gallery-note">Trial captions retain the source playback speeds. Trials share elapsed playback time; shorter recordings hold their final frame while the remaining trials continue.</p>
+  </section>
+  <section class="results-section" id="robocasa" aria-labelledby="robocasa-title">
+    <h2 id="robocasa-title">RoboCasa-GR1 Tabletop</h2>
+    <p class="section-description">All 24 task rollouts, organized by the task groups in the source materials.</p>
+    <div id="robocasa-gallery"></div>
+  </section>
+  <section class="results-section" id="libero" aria-labelledby="libero-title">
+    <h2 id="libero-title">LIBERO</h2>
+    <p class="section-description">All 40 task rollouts across LIBERO-Spatial, Object, Goal and Long.</p>
+    <div id="libero-gallery"></div>
+  </section>
+  <noscript><p>Enable JavaScript to view the rollout galleries. All 82 original video files are included in the videos folder.</p></noscript>
+  <footer><p>MoReWAM · Motion-Guided Representations for World-Action Modeling</p></footer>
+</main>
+</body>
+</html>
