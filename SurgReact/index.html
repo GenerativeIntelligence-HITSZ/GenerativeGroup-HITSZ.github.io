@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="SurgReact: Learning instrument-conditioned tissue geometry for surgical world modeling. Paper, overview video, method, and supplementary comparisons.">
+  <meta name="theme-color" content="#ffffff">
+  <title>From Actions to Reactions | SurgReact</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/gallery.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="paper-header">
+      <h1><span class="paper-name">From Actions to Reactions:</span><br>Learning Instrument-Conditioned Tissue Geometry<br class="desktop-break"> for Surgical World Modeling</h1>
+      <div class="authors"><span>Haoran Shi<sup>1</sup></span><span>Zhixin Wu<sup>1</sup></span><span>Chenxi Zheng<sup>2</sup></span><span>Cheng Xu<sup>3</sup></span><span>Qiang Huang<sup>1</sup></span><span>Shengfeng He<sup>3</sup></span><span>Yangyang Xu<sup>1,†</sup></span><span>Jun Yu<sup>1</sup></span></div>
+      <div class="affiliations"><span><sup>1</sup> Harbin Institute of Technology</span><span><sup>2</sup> South China University of Technology</span><span><sup>3</sup> Singapore Management University</span></div>
+      <p class="correspondence">† Corresponding author</p>
+      <nav class="paper-links" aria-label="Project navigation">
+        <a href="assets/papers/paper.pdf" target="_blank" rel="noopener">Paper</a>
+        <a href="#project-video">Video</a>
+        <a href="#comparisons">Comparisons</a>
+        <a href="#method">Method</a>
+        <a href="assets/papers/supplement.pdf" target="_blank" rel="noopener">Supplement</a>
+      </nav>
+    </header>
+
+    <section class="project-video-section" id="project-video" aria-label="SurgReact overview video">
+      <figure>
+        <video class="project-video" id="overview-video" src="assets/videos/overview.mp4" poster="assets/images/poster-overview.jpg" width="1920" height="1080" controls playsinline preload="none" aria-label="SurgReact narrated research presentation">Your browser does not support embedded video. <a href="assets/videos/overview.mp4">Download the video.</a></video>
+        <figcaption>SurgReact explicitly predicts tissue reactions before generating future surgical video.</figcaption>
+      </figure>
+    </section>
+
+    <section class="abstract-section" aria-labelledby="abstract-title">
+      <h2 id="abstract-title">Abstract</h2>
+      <p>Surgical world models predict future surgical observations from visual history and instrument actions, supporting surgical simulation and robot learning. However, existing approaches often prioritize instrument motion and visual fidelity, leaving the resulting tissue reactions implicit in video synthesis. We present <strong>SurgReact</strong>, a surgical world model that explicitly models tissue reactions before generating future video. Our key idea is to predict tissue responses as pointmaps, allowing deformation to be directly learned and supervised before appearance synthesis. SurgReact first forecasts instrument trajectories and transports the observed instrument surface to construct future instrument pointmaps. An action-conditioned tissue reaction predictor then combines future instrument geometry with historical tissue observations, constructs a geometric reference, and learns coordinate refinements to capture how tissue reacts to instrument motion. The resulting pointmaps guide video generation, while teacher–student distillation helps the generator use imperfect predicted geometry. Experiments demonstrate state-of-the-art instrument–tissue interaction prediction and competitive visual quality on the evaluated benchmarks. Furthermore, SurgReact-generated observations improve downstream surgical action prediction.</p>
+    </section>
+
+    <section class="method-section" id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Method</h2>
+      <figure>
+        <a class="method-zoom" href="assets/images/method-overview.webp" target="_blank" rel="noopener" aria-label="Enlarge SurgReact method overview"><img src="assets/images/method-overview.webp" width="3005" height="1603" loading="lazy" alt="SurgReact framework: predict future instrument geometry, model instrument-conditioned tissue reactions through reference selection and coordinate refinement, then generate future video with geometry guidance and teacher–student distillation."></a>
+        <figcaption>Overview of SurgReact. Click the figure to enlarge.</figcaption>
+      </figure>
+    </section>
+
+    <nav class="section-nav" aria-label="Supplementary video sections"><a href="#comparisons">Comparisons</a><a href="#component-ablation">Component ablation</a><a href="#stage-refinement">Stage-wise refinement</a></nav>
+
+    <section class="results-section" id="comparisons" aria-labelledby="comparisons-title">
+      <h2 id="comparisons-title">Qualitative Comparisons</h2>
+      <p class="section-description">All 23 held-out cases are shown below. Videos within each case play in sync.</p>
+      <div id="comparison-gallery"></div>
+      <noscript><p>Enable JavaScript to use the synchronized video players. All original clips are included in the videos folder.</p></noscript>
+    </section>
+
+    <section class="results-section" id="ablations" aria-labelledby="ablations-title">
+      <h2 id="ablations-title">Ablation Studies</h2>
+      <p class="section-description">Compare instrument trajectory prediction, coordinate refinement, and stage-wise geometry progression.</p>
+      <div id="ablation-gallery"></div>
+    </section>
+
+    <footer><p>SurgReact · From Actions to Reactions</p></footer>
+  </main>
+</body>
+</html>
